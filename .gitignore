@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+temp_*.csv
+grafik_*.png
+users.db
